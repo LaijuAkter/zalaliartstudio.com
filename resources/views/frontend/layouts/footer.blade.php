@@ -1,47 +1,63 @@
 <!-- Footer Start -->
-<div class="container-fluid bg-dark text-secondary p-5 footer">
+<div class="container-fluid bg-white text-success py-5 footer">
     <div class="row g-5 text-center text-md-start">
 
         <!-- Quick Links -->
         <div class="col-lg-3 col-md-6">
-            <h3 class="text-white mb-4">Quick Links</h3>
-            <div class="d-flex flex-column justify-content-start">
-                <a class="text-secondary mb-2" href="{{ route('home') }}">Home</a>
-                <a class="text-secondary mb-2" href="{{ route('about') }}">Biography</a>
-                <a class="text-secondary mb-2" href="{{ route('contact') }}">Contact Us</a>
+ <h4 class="text-dark mb-4" style="display: inline-block; border-bottom: 2px solid #04091e; padding-bottom: 6px;">
+    Quick Links
+</h4>
+
+
+            <div class="d-flex flex-column">
+                <a class="text-success mb-2" href="{{ route('home') }}">Home</a>
+                <a class="text-success mb-2" href="{{ route('about') }}">Biography</a>
+                <a class="text-success mb-2" href="{{ route('contact') }}">Contact Us</a>
             </div>
         </div>
 
         <!-- Products -->
         <div class="col-lg-3 col-md-6">
-            <h3 class="text-white mb-4">Products</h3>
-            <div class="d-flex flex-column justify-content-start">
-                <a class="text-secondary mb-2" href="#{{ route('drawing') }}">Drawing</a>
-                <a class="text-secondary mb-2" href="{{ route('painting') }}">Painting</a>
-                <a class="text-secondary mb-2" href="{{ route('ceramics') }}">Ceramics & Pottery</a>
+             <h4 class="text-dark mb-4" style="display: inline-block; border-bottom: 2px solid #04091e; padding-bottom: 6px;">
+    Products
+</h4>
+            <div class="d-flex flex-column">
+                <a class="text-success mb-2" href="{{ route('drawing') }}">Drawing</a>
+                <a class="text-success mb-2" href="{{ route('painting') }}">Painting</a>
+                <a class="text-success mb-2" href="{{ route('ceramics') }}">Ceramics & Pottery</a>
             </div>
         </div>
 
-        <!-- Get In Touch -->
+        <!-- Contact -->
         <div class="col-lg-3 col-md-6">
-            <h3 class="text-white mb-4">Get In Touch</h3>
-            <p class="mb-2"><i class="bi bi-telephone text-primary me-2"></i> +1 647 938 2569</p>
-            <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i> nurzalali65@gmail.com</p>
+             <h4 class="text-dark mb-4" style="display: inline-block; border-bottom: 2px solid #04091e; padding-bottom: 6px;">
+               Get In Touch
+          </h4>
+            <p class="mb-2 text-success"><i class="bi bi-telephone text-success me-2"></i> +1 647 938 2569</p>
+            <p class="mb-2 text-success"><i class="bi bi-envelope-open text-success me-2"></i> nurzalali65@gmail.com</p>
         </div>
 
+        <!-- Social Icons -->
         <div class="col-lg-3 col-md-6 text-center">
-            <h3 class="text-white mb-4">Follow Us</h3>
-            <div class="d-flex justify-content-center mt-3">                
-                <a class="btn btn-primary btn-lg-square rounded-circle mr-2" href="#">
-                    <i class="bi bi-facebook text-light me-2"></i>
-                    </a>
-                    <a class="btn btn-primary btn-lg-square rounded-circle" href="#">
-                        <i class="bi bi-linkedin text-light me-2"></i>
-                    </a>
+         <h4 class="text-dark mb-4" style="display: inline-block; border-bottom: 2px solid #04091e; padding-bottom: 6px;">
+   Follow Us
+</h4>
+            <div class="d-flex justify-content-center gap-3">
+
+                <a class="rounded-circle d-flex align-items-center justify-content-center" 
+                   href="#"
+                   style="width: 45px; height: 45px; background:#04091e;">
+                    <i class="bi bi-facebook text-white fs-5"></i>
+                </a>
+
+                <a class="rounded-circle d-flex align-items-center justify-content-center" 
+                   href="#" 
+                   style="width: 45px; height: 45px; background:#04091e;">
+                    <i class="bi bi-linkedin text-white fs-5"></i>
+                </a>
 
             </div>
         </div>
-
 
     </div>
 </div>
@@ -49,15 +65,24 @@
 
 
 <!-- Bottom Bar -->
-<div class="container-fluid bg-dark text-secondary text-center border-top py-4 px-5"
-    style="border-color: rgba(256, 256, 256, .1) !important;">
-    <p class="m-0 text-white">&copy; <a class="text-white" href="#">Zalali Art Studio</a>. All Rights
-        Reserved.</p>
-    <div class="mt-2">
-        <iframe frameborder="0" src="https://www.bdtradeinfo.com/atyp/poweredby08.html?&linkTarget=_blank"
-            width="100%" height="30px" scrolling="no" class="text-warning"></iframe>
-    </div>
+<div class="container-fluid text-center py-4 px-5"
+    style="background-color: #ffffff; color: #04091e;">
+
+    <!-- Top border as a short centered line -->
+    <div style="width: 950px; height: 2px;        
+        background-color: #04091e;
+        margin: 0 auto 10px;"></div>
+    
+    <p class="m-0" style="color: #04091e;">
+        &copy; 
+        <a class="fw-bold" href="#" style="color: #04091e; text-decoration: none;">
+            Zalali Art Studio
+        </a>. All Rights Reserved.
+    </p>
+
 </div>
+
+
 
 
 <!-- Footer End -->
